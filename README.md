@@ -99,6 +99,8 @@ When I'm not wrangling datasets, I'm obsessing over Power BI design, clean SQL l
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
+*Excel: Pivot Tables, VLOOKUP/XLOOKUP, Data Validation, Conditional Formatting &nbsp;•&nbsp; EDA &nbsp;•&nbsp; KPI Reporting*
+
 <br/>
 
 **📈 &nbsp;Data Visualization & BI**
@@ -117,6 +119,8 @@ When I'm not wrangling datasets, I'm obsessing over Power BI design, clean SQL l
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge&logo=groq&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+*Prompt Engineering &nbsp;•&nbsp; Classification &nbsp;•&nbsp; Feature Engineering &nbsp;•&nbsp; Predictive Analytics &nbsp;•&nbsp; Model Evaluation*
 
 <br/>
 
@@ -193,30 +197,30 @@ flowchart LR
 
 <br/>
 
+### 🧑‍💼 &nbsp;AI-Powered Workforce Analytics Assistant
+**`MySQL` · `Power BI` · `Python` · `SQLite` · `Streamlit` · `Groq LLM`**
+
+- Engineered 22 SQL queries to analyze workforce data for 1,470 employees and built a 3-page Power BI dashboard surfacing attrition, salary, and retention insights.
+- Built a text-to-SQL conversational assistant with Python, SQLite, Streamlit, and Groq LLM that generates and validates SQL from natural-language questions, blocking unsafe queries.
+- Automated workforce reporting by integrating dynamic SQL generation, interactive dashboards, and LLM-generated explanations, cutting manual reporting effort.
+
+<br/>
+
 ### 📉 &nbsp;Customer Retention Intelligence System
 **`Python` · `XGBoost` · `Streamlit` · `Looker Studio`**
 
 - Conducted EDA and feature engineering on 7,000+ telecom customer records to identify key churn drivers.
-- Engineered churn prediction models (Decision Tree, Random Forest, XGBoost) and improved recall using SMOTE to address class imbalance.
-- Deployed an interactive Streamlit app and Looker Studio dashboard to support data-driven customer retention decisions.
-
-<br/>
-
-### 🧑‍💼 &nbsp;AI-Powered Workforce Analytics Assistant
-**`MySQL` · `Power BI` · `Python` · `SQLite` · `Streamlit` · `Groq LLM`**
-
-- Leveraged 22 SQL queries to analyze workforce data for 1,470 employees and built a 3-page Power BI dashboard surfacing attrition, salary, and retention insights.
-- Developed a conversational AI assistant using Python, SQLite, Streamlit, and Groq LLM to deliver SQL-backed HR analytics through natural-language queries.
-- Automated workforce reporting by integrating SQL analytics, interactive dashboards, and LLM-generated explanations to support data-driven HR decisions.
+- Engineered and compared Decision Tree, Random Forest, and XGBoost churn prediction models, improving recall via SMOTE to address class imbalance.
+- Deployed an interactive Streamlit app and Looker Studio dashboard, enabling stakeholders to act on churn risk in real time.
 
 <br/>
 
 ### 📺 &nbsp;OTT Viewer Retention & Engagement Analytics
 **`MySQL` · `Power BI` · `Excel`**
 
-- Analyzed 35,000+ viewer sessions using advanced SQL (Joins, CTEs, Window Functions) to uncover churn drivers, retention patterns, and genre-wise engagement trends.
+- Analyzed 35,000+ viewer sessions using advanced SQL (joins, CTEs, window functions) to uncover churn drivers, retention patterns, and genre-wise engagement trends.
 - Designed an interactive Power BI dashboard with KPI tracking and trend analysis to visualize retention risk and content performance across platforms.
-- Delivered data-driven insights that enabled stakeholders to identify high-risk viewer segments and inform content strategy decisions.
+- Delivered insights that enabled stakeholders to identify high-risk viewer segments and inform content strategy decisions.
 
 <br/>
 
