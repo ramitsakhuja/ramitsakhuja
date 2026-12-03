@@ -103,9 +103,3 @@ Analyzed **35,000+ viewer sessions** using advanced SQL (joins, CTEs, window fun
 🎸 &nbsp;Guitar: Distinction in Initial, Preliminary & Grade 1, London College of Music (University of West London)
 
 <br/>
-
-
-
-<img src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:C9885C,100:87A878&section=footer" width="100%" alt="" />
-
-</div>
