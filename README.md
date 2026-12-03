@@ -104,22 +104,7 @@ Analyzed **35,000+ viewer sessions** using advanced SQL (joins, CTEs, window fun
 
 <br/>
 
-## ❦ &nbsp;GitHub, Quietly
 
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=ramitsakhuja&show_icons=true&hide_border=true&bg_color=00000000&title_color=C9885C&icon_color=87A878&text_color=8E8A84&include_all_commits=true" alt="GitHub stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramitsakhuja&layout=compact&hide_border=true&bg_color=00000000&title_color=C9885C&text_color=8E8A84" alt="Top languages" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-✦ &nbsp; *Open to a good conversation about data.* &nbsp; ✦
-
-[portfolio](https://ramitsakhuja.netlify.app/) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/ramit-sakhuja/) &nbsp;·&nbsp; [email](mailto:ramit.sakhuja1234@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:C9885C,100:87A878&section=footer" width="100%" alt="" />
 
